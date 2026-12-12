@@ -3,8 +3,8 @@
 // ==========================================
 const CONFIG = {
   listName: "All-You-Can-Beat List",
-  maxPoints: 750, // Points for #1
-  minPoints: 300,   // Points for the last ranked level
+  maxPoints: 200, // Points for #1
+  minPoints: 20,   // Points for the last ranked level
   listSize: 50    // How many levels award points
 };
 

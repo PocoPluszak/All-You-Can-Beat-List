@@ -8,5 +8,15 @@ const levels = [
     showcase: "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
 	thumbnail: "https://i.postimg.cc/htg2RQ1y/20261110172238-1.png",
     position: 1
+},
+	{
+    id: 2,
+    name: "Example Level 2",
+    creator: "Example Creator 2",
+    verifier: "Example Verifier 2",
+    levelID: "123456789",
+    showcase: "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+	thumbnail: "https://i.postimg.cc/htg2RQ1y/20261110172238-1.png",
+    position: 2
 }
 	];
